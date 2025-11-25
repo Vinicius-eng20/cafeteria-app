@@ -1,0 +1,65 @@
+# Node / JavaScript
+node_modules/
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log
+package-lock.json
+pnpm-lock.yaml
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+lib/
+serverless/
+
+# Runtime files
+.env
+.env.local
+.env.*.local
+*.local
+logs/
+*.log
+npm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Misc caches
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Framework-specific (optional)
+.next/
+.nuxt/
+.vercel/
+.turbo/
+.firebase/
+
+# Redis persistence and logs
+dump.rdb
+appendonly.aof
+redis.conf
+redis.log
+
+# Temporary files
+/tmp/
+/*.tmp
+
